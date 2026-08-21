@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ServiceHub — Book a Service</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar-logo">
+      <span class="logo-mark">SH</span>
+      <span class="logo-text">ServiceHub</span>
+    </div>
+    <nav class="navbar-links">
+      <a href="#" class="active">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+    </nav>
+    <div class="navbar-user">
+      <span class="username">Hi, Riya</span>
+      <button class="logout-btn" id="logoutBtn">Logout</button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main-grid">
+
+    <!-- LEFT SECTION -->
+    <section class="left-panel">
+      <div class="card">
+        <h2>Added Items</h2>
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>S.No</th>
+              <th>Service Name</th>
+              <th>Price</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cartBody">
+          </tbody>
+        </table>
+
+        <div id="emptyCartMsg" class="empty-msg">
+          <span class="info-icon">i</span>
+          <p><strong>No items added</strong></p>
+          <p class="muted">Add items to the cart from the services bar</p>
+        </div>
+
+        <div class="total-row">
+          <span>Total Amount</span>
+          <span id="totalAmount">₹0</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Book Now</h2>
+        <form id="bookingForm">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="John Doe" required />
+
+          <div class="form-row">
+            <div>
+              <label for="email">Email ID</label>
+              <input type="email" id="email" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="0000000000" required />
+            </div>
+          </div>
+
+          <button type="submit" id="bookNowBtn" class="book-btn" disabled>
+            Book Now
+          </button>
+          <p class="hint" id="bookHint">Add at least one item to the cart to book</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- RIGHT SECTION -->
+    <section class="right-panel card">
+      <h2>Browse Our Services</h2>
+      <p class="muted">Click "Add Item" to add a service to your cart, or "Skip Item" to move on.</p>
+
+      <div id="serviceDisplay" class="service-display">
+      </div>
+
+      <p class="hint">Add the items to the cart and book now</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
